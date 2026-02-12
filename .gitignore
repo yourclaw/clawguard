@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Claude Code local settings
+.claude/
+
+# Node (in case any gets created here)
+node_modules/
+dist/
+
+# Environment
+.env
+.env.local
